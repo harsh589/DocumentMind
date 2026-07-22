@@ -15,7 +15,7 @@
 
 **Upload any PDF document → AI reads, understands & answers your questions instantly!**
 
-*Built with Spring Boot + Spring AI + Ollama (100% Local & Private — No data sent to cloud)*
+*Built with Spring Boot + Spring AI + Ollama *
 
 </div>
 

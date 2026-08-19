@@ -19,7 +19,6 @@
 
 </div>
 
----
 
 ## 📌 Table of Contents
 
@@ -32,7 +31,7 @@
 - [🔧 Configuration](#-configuration)
 - [🤝 Contributing](#-contributing)
 
----
+
 
 ## ✨ Features
 

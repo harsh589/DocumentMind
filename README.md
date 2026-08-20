@@ -330,8 +330,6 @@ git push origin feature/amazing-feature
 # 5. Open a Pull Request
 ```
 
----
-
 <div align="center">
 
 ### ⭐ Star this repo if you found it helpful!

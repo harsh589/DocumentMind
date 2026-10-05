@@ -19,7 +19,6 @@
 
 </div>
 
----
 
 ## 📌 Table of Contents
 
@@ -32,7 +31,7 @@
 - [🔧 Configuration](#-configuration)
 - [🤝 Contributing](#-contributing)
 
----
+
 
 ## ✨ Features
 
@@ -330,8 +329,6 @@ git push origin feature/amazing-feature
 
 # 5. Open a Pull Request
 ```
-
----
 
 <div align="center">
 
